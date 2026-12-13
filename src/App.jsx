@@ -117,7 +117,7 @@ function App() {
         <p className="entry-copy">For the day the world became more beautiful — and for my Home Minister, the Madam who makes my world feel like home.</p>
         <p className="entry-date"><Sparkles size={14}/> Born {birthDateLabel}</p>
         <button className="primary-button entry-button" onClick={enterUniverse}>Open your little universe <Heart size={16}/></button>
-        <span className="entry-footnote">A birthday wish, written only for you ♡</span>
+        <span className="entry-footnote">A birthday wish, written only for you Medam♡</span>
       </motion.div>
     </motion.section>}</AnimatePresence>
     <header className="topbar" inert={!entered ? '' : undefined}><a className="brand" href="#top"><span className="brand-mark">♡</span><span>little universe<small>MADE JUST FOR YOU</small></span></a><nav><a href="#memories">Memories</a><a href="#letters">Letters</a><a href="#wishes">Wishes</a></nav><button className="sound-button" onClick={toggleMusic} aria-label="Toggle ambient music">{musicOn ? <Volume2 size={16}/> : <VolumeX size={16}/>}<span>{musicOn ? 'Sound on' : 'Sound off'}</span></button></header>
