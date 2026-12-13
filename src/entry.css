@@ -1,0 +1,490 @@
+.entry-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  padding: 24px;
+  background:
+    radial-gradient(ellipse at 50% 42%, rgba(120, 72, 111, .36), transparent 48%),
+    rgba(15, 9, 24, .96);
+  backdrop-filter: blur(16px);
+}
+
+.entry-card {
+  position: relative;
+  isolation: isolate;
+  width: min(100%, 590px);
+  padding: 70px 48px 45px;
+  overflow: hidden;
+  border: 1px solid rgba(233, 175, 196, .28);
+  background: linear-gradient(155deg, rgba(53, 34, 62, .94), rgba(27, 18, 40, .97));
+  box-shadow: 0 30px 110px rgba(0, 0, 0, .42), inset 0 0 50px rgba(233, 175, 196, .035);
+  text-align: center;
+}
+
+.entry-card > :not(.entry-orbit) {
+  position: relative;
+  z-index: 1;
+}
+
+.entry-card > .eyebrow {
+  justify-content: center;
+}
+
+.entry-orbit {
+  position: absolute;
+  z-index: -1;
+  left: 50%;
+  top: 41%;
+  width: 430px;
+  height: 190px;
+  border: 1px solid rgba(233, 175, 196, .11);
+  border-radius: 50%;
+  transform: translate(-50%, -50%) rotate(-24deg);
+  pointer-events: none;
+}
+
+.entry-orbit-two {
+  width: 520px;
+  height: 260px;
+  transform: translate(-50%, -50%) rotate(28deg);
+  border-color: rgba(216, 182, 106, .12);
+}
+
+.entry-heart {
+  display: block;
+  margin-bottom: 20px;
+  color: #efc3d6;
+  font: 54px 'Cormorant Garamond', serif;
+  text-shadow: 0 0 35px rgba(233, 175, 196, .7);
+  animation: twinkle 2.8s infinite;
+}
+
+.entry-kicker {
+  margin: 20px 0 0;
+  color: #d7a9bf;
+  font: italic 21px 'Cormorant Garamond', serif;
+}
+
+.entry-card h1 {
+  margin: 12px 0 20px;
+  color: #fff3f8;
+  font: 500 clamp(42px, 8vw, 66px)/1.02 'Playfair Display', serif;
+  letter-spacing: -1.7px;
+}
+
+.entry-card h1 em {
+  color: #e9b4ca;
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500;
+}
+
+.entry-copy {
+  max-width: 410px;
+  margin: 0 auto;
+  color: #c3b3c6;
+  font-size: 13px;
+  font-weight: 300;
+  line-height: 1.9;
+}
+
+.entry-date {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin: 20px 0 25px;
+  color: #e4c4d5;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.entry-date svg {
+  color: #d8b66a;
+}
+
+.entry-button {
+  justify-content: center;
+  min-height: 49px;
+}
+
+.entry-footnote {
+  display: block;
+  margin-top: 21px;
+  color: #a997ae;
+  font: italic 16px 'Cormorant Garamond', serif;
+}
+
+.birth-date {
+  margin: -20px 0 30px;
+  color: #bcaabe;
+  font-size: 10px;
+  letter-spacing: 1.2px;
+}
+
+.birth-date span {
+  margin-left: 5px;
+  color: #e9afc4;
+}
+
+.memory-grid {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+
+.memory-card {
+  grid-column: span 2;
+}
+
+.memory-card:nth-last-child(2):nth-child(3n + 1) {
+  grid-column: 2 / span 2;
+}
+
+.memory-card:last-child:nth-child(3n + 2) {
+  grid-column: 4 / span 2;
+}
+
+.wish-star-personal span {
+  color: #f3d87c;
+  filter: drop-shadow(0 0 10px rgba(243, 216, 125, .9));
+}
+
+.wish-form {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 10px;
+  max-width: 620px;
+  margin: 24px auto 0;
+}
+
+.wish-form input {
+  flex: 1 1 250px;
+  min-width: 0;
+  padding: 14px 16px;
+  color: #f8edf3;
+  border: 1px solid rgba(232, 180, 204, .24);
+  border-radius: 3px;
+  outline: none;
+  background: rgba(255, 255, 255, .045);
+  font-size: 12px;
+}
+
+.wish-form input::placeholder {
+  color: #a997ae;
+}
+
+.wish-form input:focus {
+  border-color: #d99ab6;
+  box-shadow: 0 0 0 3px rgba(217, 154, 182, .1);
+}
+
+.wish-confirmation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin: 18px 0 0;
+  color: #e8c5d6;
+  font: italic 18px 'Cormorant Garamond', serif;
+}
+
+.constellation-section {
+  padding-top: 40px;
+  padding-bottom: 110px;
+}
+
+.constellation-stage {
+  position: relative;
+  width: min(100%, 900px);
+  height: min(50vw, 450px);
+  min-height: 340px;
+  margin: 0 auto 14px;
+  overflow: hidden;
+  border: 1px solid rgba(233, 175, 196, .18);
+  border-radius: 48% / 46%;
+  background: radial-gradient(ellipse, rgba(133, 87, 150, .19), rgba(255, 255, 255, .015) 66%, transparent 76%);
+}
+
+.constellation-stage::before {
+  content: '';
+  position: absolute;
+  z-index: 0;
+  inset: 7%;
+  border: 1px dashed rgba(233, 175, 196, .12);
+  border-radius: 50%;
+  animation: constellation-orbit 78s linear infinite;
+}
+
+.constellation-stage::after {
+  content: '';
+  position: absolute;
+  z-index: 0;
+  inset: 18% 5%;
+  border: 1px solid rgba(216, 182, 106, .1);
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 0, #f3d87c 0 2px, transparent 4px);
+  animation: constellation-orbit 52s linear infinite reverse;
+  pointer-events: none;
+}
+
+.constellation-stage.constellation-complete {
+  border-color: rgba(243, 216, 124, .4);
+  box-shadow: inset 0 0 55px rgba(233, 175, 196, .12), 0 0 45px rgba(233, 175, 196, .12);
+  transition: border-color .6s, box-shadow .6s;
+}
+
+.constellation-lines {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.constellation-shooting-star {
+  position: absolute;
+  z-index: 1;
+  top: 34%;
+  left: -12%;
+  width: 110px;
+  height: 1px;
+  opacity: 0;
+  transform: rotate(-25deg);
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .9), transparent);
+  filter: drop-shadow(0 0 7px rgba(243, 216, 124, .9));
+  animation: constellation-shooting-star 9s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.constellation-shooting-star::after {
+  content: '';
+  position: absolute;
+  top: -2px;
+  right: 12px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #fff8df;
+  box-shadow: 0 0 12px 3px rgba(243, 216, 124, .75);
+}
+
+.constellation-lines path {
+  fill: none;
+  stroke: #e9afc4;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  filter: drop-shadow(0 0 8px rgba(233, 175, 196, .8));
+}
+
+.constellation-star {
+  position: absolute;
+  z-index: 2;
+  width: 76px;
+  height: 76px;
+  margin: -38px 0 0 -38px;
+  padding: 4px;
+  border: 1px solid rgba(233, 175, 196, .38);
+  border-radius: 50%;
+  background: #21182e;
+  box-shadow: 0 0 18px rgba(233, 175, 196, .2);
+  cursor: pointer;
+  transition: border-color .25s, box-shadow .25s, opacity .25s;
+}
+
+.constellation-star img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  animation: constellation-photo-glow 3.8s ease-in-out infinite;
+  animation-delay: var(--star-delay, 0s);
+}
+
+.constellation-star span {
+  position: absolute;
+  right: -5px;
+  bottom: -3px;
+  display: grid;
+  width: 22px;
+  height: 22px;
+  place-items: center;
+  border: 1px solid rgba(233, 175, 196, .45);
+  border-radius: 50%;
+  background: #30213f;
+  color: #f1d4e2;
+  font-size: 8px;
+  letter-spacing: .3px;
+}
+
+.constellation-star:disabled {
+  cursor: not-allowed;
+  opacity: .58;
+  filter: saturate(.65);
+}
+
+.constellation-star.star-connected {
+  border-color: #e4c47d;
+}
+
+.constellation-star.star-next {
+  border-color: #f3d87c;
+  animation: constellation-pulse 1.8s ease-in-out infinite;
+}
+
+.constellation-star:focus-visible {
+  outline: 2px solid #f3d87c;
+  outline-offset: 5px;
+}
+
+.constellation-progress {
+  min-height: 18px;
+  margin: 16px 0 0;
+  color: #bda9bf;
+  font-size: 10px;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.constellation-reveal {
+  max-width: 620px;
+  margin: 28px auto 0;
+  padding: 28px 30px;
+  border: 1px solid rgba(216, 182, 106, .28);
+  background: linear-gradient(120deg, rgba(216, 182, 106, .07), rgba(255, 255, 255, .025));
+  box-shadow: 0 15px 55px rgba(0, 0, 0, .12);
+  text-align: center;
+}
+
+.constellation-reveal .eyebrow {
+  justify-content: center;
+}
+
+.constellation-reveal p {
+  margin: 18px auto 12px;
+  color: #e1ccdc;
+  font: 20px/1.65 'Cormorant Garamond', serif;
+}
+
+.constellation-signature {
+  color: #e9b4ca;
+  font: italic 19px 'Cormorant Garamond', serif;
+}
+
+@keyframes constellation-pulse {
+  0%, 100% { box-shadow: 0 0 12px rgba(243, 216, 124, .26); }
+  50% { box-shadow: 0 0 28px rgba(243, 216, 124, .75); }
+}
+
+@keyframes constellation-orbit {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes constellation-photo-glow {
+  0%, 100% { filter: brightness(1) saturate(1); transform: scale(1); }
+  50% { filter: brightness(1.13) saturate(1.08); transform: scale(1.045); }
+}
+
+@keyframes constellation-shooting-star {
+  0%, 68% { opacity: 0; transform: translate3d(0, 0, 0) rotate(-25deg); }
+  71% { opacity: 1; }
+  86%, 100% { opacity: 0; transform: translate3d(90vw, -170px, 0) rotate(-25deg); }
+}
+
+@media (max-width: 600px) {
+  .entry-screen {
+    padding: 17px;
+  }
+
+  .entry-card {
+    padding: 55px 23px 34px;
+  }
+
+  .entry-heart {
+    margin-bottom: 14px;
+  }
+
+  .entry-copy {
+    font-size: 12px;
+  }
+
+  .entry-orbit {
+    width: 330px;
+  }
+
+  .entry-orbit-two {
+    width: 410px;
+  }
+
+  .memory-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .memory-card,
+  .memory-card:nth-last-child(2):nth-child(3n + 1),
+  .memory-card:last-child:nth-child(3n + 2) {
+    grid-column: 1;
+  }
+
+  .wish-form {
+    flex-direction: column;
+  }
+
+  .wish-form input,
+  .wish-form .primary-button {
+    width: 100%;
+  }
+
+  .wish-form .primary-button {
+    justify-content: center;
+  }
+
+  .constellation-section {
+    padding-top: 15px;
+    padding-bottom: 80px;
+  }
+
+  .constellation-stage {
+    height: 320px;
+    min-height: 320px;
+    border-radius: 34px;
+  }
+
+  .constellation-star {
+    width: 62px;
+    height: 62px;
+    margin: -31px 0 0 -31px;
+  }
+
+  .constellation-star span {
+    width: 19px;
+    height: 19px;
+  }
+
+  .constellation-stage::after {
+    inset: 22% 2%;
+  }
+
+  .constellation-shooting-star {
+    top: 40%;
+  }
+
+  .constellation-reveal {
+    padding: 24px 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .constellation-stage::before,
+  .constellation-stage::after,
+  .constellation-shooting-star,
+  .constellation-star img,
+  .constellation-star.star-next {
+    animation: none;
+  }
+}
